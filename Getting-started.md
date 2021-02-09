@@ -1,0 +1,46 @@
+# This tutorial is for Windows 10, make sure you have the Windows 10 installed and update to date.
+
+# Installing Android Studio
+
+Visit the web page https://developer.android.com/studio/ and download android studio.
+
+<img width="502" alt="Screen Shot 2021-02-07 at 23 50 11" src="https://user-images.githubusercontent.com/63708869/107321156-a2b03500-6ad4-11eb-939b-94d612e02eeb.png">
+
+Please follow the installation instruction, just next and finish the installation.
+
+# Install NodeJS
+
+Visit web page https://nodejs.org/en/ and download NodeJS. Open and install it like a normal software.
+
+Download the APP source code from codecanyon.com. Extract to the Desktop or any location you like.
+
+Right click to project folder (same folder with file index.js), then click Open Shell here.
+
+<img width="840" alt="Screen Shot 2021-02-08 at 01 25 38" src="https://user-images.githubusercontent.com/63708869/107321551-51547580-6ad5-11eb-9188-0afab7b00f0a.png">
+
+Now run this command:
+
+`npm install`
+
+It should take a while to finish (around 5 minutes).
+
+Use any editor (such as Note editor, Notepad++), to open file engine\app\config\Global.js, and change your API URL:
+
+`API_URL: 'https://musicengine.top/api',`
+
+to 
+
+`API_URL: 'https://yoursite.top/api',`
+
+Now open Android Studio, Install mission Build tool, make sure you selected Build tool version 28, 28.0.0.3 and 29.0.0.2
+
+
+<img width="631" alt="Screen Shot 2021-02-09 at 12 55 05" src="https://user-images.githubusercontent.com/63708869/107321933-0be47800-6ad6-11eb-9763-f89cfcd9e12d.png">
+
+<img width="666" alt="Screen Shot 2021-02-09 at 12 56 44" src="https://user-images.githubusercontent.com/63708869/107322042-464e1500-6ad6-11eb-9953-24cb7ea7cb80.png">
+
+Now Click to File menu, open the android project (android folder, not the folder contain index.js)
+
+Sync and Build
+
+
