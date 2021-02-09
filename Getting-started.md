@@ -32,6 +32,10 @@ to
 
 `API_URL: 'https://yoursite.top/api',`
 
+Build or assets by type this command in the PowerShell
+
+`npx react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle`
+
 # Now open Android Studio, Install mission Build tool, make sure you selected Build tool version 28, 28.0.0.3 and 29.0.0.2
 
 <img width="631" alt="Screen Shot 2021-02-09 at 12 55 05" src="https://user-images.githubusercontent.com/63708869/107321933-0be47800-6ad6-11eb-9763-f89cfcd9e12d.png">
