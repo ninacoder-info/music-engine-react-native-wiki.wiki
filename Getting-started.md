@@ -1,4 +1,4 @@
-# This tutorial is for Windows 10, make sure you have the Windows 10 installed and update to date.
+## This tutorial is for Windows 10, make sure you have the Windows 10 installed and update to date.
 
 # Installing Android Studio
 
@@ -12,7 +12,7 @@ Please follow the installation instruction, just next and finish the installatio
 
 Visit web page https://nodejs.org/en/ and download NodeJS. Open and install it like a normal software.
 
-Download the APP source code from codecanyon.com. Extract to the Desktop or any location you like.
+# Download the APP source code from codecanyon.com. Extract to the Desktop or any location you like.
 
 Right click to project folder (same folder with file index.js), then click Open Shell here.
 
@@ -32,8 +32,7 @@ to
 
 `API_URL: 'https://yoursite.top/api',`
 
-Now open Android Studio, Install mission Build tool, make sure you selected Build tool version 28, 28.0.0.3 and 29.0.0.2
-
+# Now open Android Studio, Install mission Build tool, make sure you selected Build tool version 28, 28.0.0.3 and 29.0.0.2
 
 <img width="631" alt="Screen Shot 2021-02-09 at 12 55 05" src="https://user-images.githubusercontent.com/63708869/107321933-0be47800-6ad6-11eb-9763-f89cfcd9e12d.png">
 
