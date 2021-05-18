@@ -35,11 +35,7 @@ Using the default Ruby install will require you to use sudo when installing gems
 
 # Download the APP source code from codecanyon.com. Extract to the Desktop or any location you like.
 
-Right click to project folder (same folder with file index.js), then click Open Shell here.
-
-<img width="840" alt="Screen Shot 2021-02-08 at 01 25 38" src="https://user-images.githubusercontent.com/63708869/107321551-51547580-6ad5-11eb-9188-0afab7b00f0a.png">
-
-Now run this command:
+Open Terminal, cd to project file, run this command:
 
 `npm install`
 
