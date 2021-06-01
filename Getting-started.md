@@ -10,11 +10,18 @@ Please follow the installation instruction, just next and finish the installatio
 
 # Install NodeJS
 
-Visit web page https://nodejs.org/en/ and download NodeJS. Open and install it like a normal software.
+Visit web page https://nodejs.org/en/ and download NodeJS. Please download for Windows (x64) option Recommended For Most Users (currently 
+14.17.0 LTS)
+
+Open and install it like a normal software.
 
 # Download the APP source code from codecanyon.com. Extract to the Desktop or any location you like.
 
-Right click to project folder (same folder with file index.js), then click Open Shell here.
+Place project file at the Disk C of your computer, the path should like like this C:\Mobile\react-native-music-engine
+
+![Screen Shot 2021-06-01 at 14 47 58](https://user-images.githubusercontent.com/63708869/120286426-6d7c5c80-c2e8-11eb-8e45-7d7315c8e40d.png)
+
+**Hold the Keyboard Shift Button** then Right click to project folder (same folder with file index.js), then click Open Shell here.
 
 <img width="840" alt="Screen Shot 2021-02-08 at 01 25 38" src="https://user-images.githubusercontent.com/63708869/107321551-51547580-6ad5-11eb-9188-0afab7b00f0a.png">
 
@@ -22,7 +29,17 @@ Now run this command:
 
 `npm install`
 
+![Screen Shot 2021-06-01 at 14 48 46](https://user-images.githubusercontent.com/63708869/120286496-7f5dff80-c2e8-11eb-8937-291294f2ed1b.png)
+
 It should take a while to finish (around 5 minutes).
+
+If you are seeing this, mean you are successfully.
+
+
+
+Verify that you see the node_modules folder was created in your project folder.
+
+
 
 Use any editor (such as Note editor, Notepad++), to open file engine\app\config\Global.js, and change your API URL:
 
